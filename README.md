@@ -57,6 +57,8 @@ Paul Maxwell-Walters [@TestingRants](https://twitter.com/TestingRants), paulwalt
 
 * [Test Design Techniques (Videos)](https://www.youtube.com/playlist?list=PLc3SzDYhhiGWW0TzISFKqAN_ic8DnZvVc)
 
+* [Test Design Techniques in the QA-ace ISTQB Glossary](https://qa-ace.com/en/glossary)
+
 * [Heuristic Test Strategy Model, James Bach](http://www.satisfice.com/tools/htsm.pdf)
 
 * [An Introduction to Scenario Testing (Cem Kaner)](http://www.kaner.com/pdfs/ScenarioIntroVer4.pdf)
