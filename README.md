@@ -79,6 +79,8 @@ Paul Maxwell-Walters [@TestingRants](https://twitter.com/TestingRants), paulwalt
 
 * [Top Test Management Tools](https://artoftesting.com/test-management-tools) 
 
+* [What manual checkout QA costs a small team, ProofSkiff](https://proofskiff.com/what-manual-checkout-qa-costs-a-small-team/)
+
 ## Exploratory Testing
 
 * [What is Exploratory Testing, James Bach](http://www.satisfice.com/articles/what_is_et.shtml)
