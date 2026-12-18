@@ -55,6 +55,8 @@ Paul Maxwell-Walters [@TestingRants](https://twitter.com/TestingRants), paulwalt
 
 * [Requirements Analysis, University of Michigan](https://web.archive.org/web/20150528190732/http://groups.engin.umd.umich.edu/CIS/course.des/cis375/ppt/lec11.ppt)
 
+* [Boundary Value Analysis: Free Interactive Exercise on Delivery Charges](https://qapracticekit.com/products/manual-qa/#sample)
+
 * [Test Design Techniques (Videos)](https://www.youtube.com/playlist?list=PLc3SzDYhhiGWW0TzISFKqAN_ic8DnZvVc)
 
 * [Heuristic Test Strategy Model, James Bach](http://www.satisfice.com/tools/htsm.pdf)
