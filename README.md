@@ -130,6 +130,8 @@ Paul Maxwell-Walters [@TestingRants](https://twitter.com/TestingRants), paulwalt
 
 * [Test Automation Learning Paths](https://testautomationu.applitools.com/)
 
+* [GoodDeal practice store, with example tests in six languages (Delta-QA)](https://delta-qa.com/playground/)
+
 ## Test Reporting
 
 * [Test Execution Reports, SoftwareTestingHelp](http://www.softwaretestinghelp.com/test-execution-report/)
